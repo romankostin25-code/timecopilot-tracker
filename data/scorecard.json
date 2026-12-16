@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T09:47:23.882968",
+  "generated_at": "2026-12-16T22:06:44.304065",
   "global": {
-    "forecasts_graded_total": 9528,
-    "directional_accuracy_7d": 0.3268,
-    "directional_accuracy_14d": 0.3326,
-    "directional_accuracy_30d": 0.3957,
-    "directional_accuracy_alltime": 0.5262,
+    "forecasts_graded_total": 9530,
+    "directional_accuracy_7d": 0.3419,
+    "directional_accuracy_14d": 0.3376,
+    "directional_accuracy_30d": 0.3978,
+    "directional_accuracy_alltime": 0.5264,
     "trend": "DECLINING"
   },
   "by_horizon": {
@@ -32,15 +32,15 @@
       "forecasts_graded": 3432
     },
     "90": {
-      "calibration_7d": 0.0902,
-      "calibration_14d": 0.1264,
-      "calibration_30d": 0.1432,
+      "calibration_7d": 0.0968,
+      "calibration_14d": 0.129,
+      "calibration_30d": 0.1452,
       "calibration_alltime": 0.5009,
-      "directional_accuracy_7d": 0.2869,
-      "directional_accuracy_14d": 0.2996,
-      "directional_accuracy_30d": 0.3189,
-      "directional_accuracy_alltime": 0.5424,
-      "forecasts_graded": 2168
+      "directional_accuracy_7d": 0.3065,
+      "directional_accuracy_14d": 0.3082,
+      "directional_accuracy_30d": 0.3253,
+      "directional_accuracy_alltime": 0.5433,
+      "forecasts_graded": 2170
     }
   },
   "by_asset": {
