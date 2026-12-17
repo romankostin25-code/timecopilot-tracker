@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T22:06:44.304065",
+  "generated_at": "2026-12-17T02:09:53.801240",
   "global": {
-    "forecasts_graded_total": 9530,
-    "directional_accuracy_7d": 0.3419,
-    "directional_accuracy_14d": 0.3376,
-    "directional_accuracy_30d": 0.3978,
-    "directional_accuracy_alltime": 0.5264,
+    "forecasts_graded_total": 9559,
+    "directional_accuracy_7d": 0.3268,
+    "directional_accuracy_14d": 0.3333,
+    "directional_accuracy_30d": 0.3926,
+    "directional_accuracy_alltime": 0.5255,
     "trend": "DECLINING"
   },
   "by_horizon": {
@@ -15,7 +15,7 @@
       "calibration_30d": 0.1613,
       "calibration_alltime": 0.3279,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.3613,
+      "directional_accuracy_14d": 0.4032,
       "directional_accuracy_30d": 0.4758,
       "directional_accuracy_alltime": 0.4916,
       "forecasts_graded": 3928
@@ -32,21 +32,21 @@
       "forecasts_graded": 3432
     },
     "90": {
-      "calibration_7d": 0.0968,
-      "calibration_14d": 0.129,
-      "calibration_30d": 0.1452,
-      "calibration_alltime": 0.5009,
-      "directional_accuracy_7d": 0.3065,
-      "directional_accuracy_14d": 0.3082,
-      "directional_accuracy_30d": 0.3253,
-      "directional_accuracy_alltime": 0.5433,
-      "forecasts_graded": 2170
+      "calibration_7d": 0.082,
+      "calibration_14d": 0.0903,
+      "calibration_30d": 0.1347,
+      "calibration_alltime": 0.4943,
+      "directional_accuracy_7d": 0.2869,
+      "directional_accuracy_14d": 0.2852,
+      "directional_accuracy_30d": 0.3167,
+      "directional_accuracy_alltime": 0.5389,
+      "forecasts_graded": 2199
     }
   },
   "by_asset": {
     "BIL": {
       "calibration_7d": null,
-      "calibration_14d": 0.4,
+      "calibration_14d": 0.5,
       "calibration_30d": 0.75,
       "directional_accuracy_7d": null,
       "directional_accuracy_14d": 0.0,
@@ -55,19 +55,19 @@
     },
     "BTC-USD": {
       "calibration_7d": null,
-      "calibration_14d": 0.2,
+      "calibration_14d": 0.0,
       "calibration_30d": 0.0625,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.6,
+      "directional_accuracy_14d": 0.5,
       "directional_accuracy_30d": 0.625,
       "consecutive_hits": 0
     },
     "CL=F": {
       "calibration_7d": null,
-      "calibration_14d": 0.4,
+      "calibration_14d": 0.5,
       "calibration_30d": 0.375,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.4,
+      "directional_accuracy_14d": 0.5,
       "directional_accuracy_30d": 0.5625,
       "consecutive_hits": 0
     },
@@ -76,7 +76,7 @@
       "calibration_14d": 0.0,
       "calibration_30d": 0.125,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.8,
+      "directional_accuracy_14d": 0.75,
       "directional_accuracy_30d": 0.875,
       "consecutive_hits": 0
     },
@@ -85,7 +85,7 @@
       "calibration_14d": 0.0,
       "calibration_30d": 0.0625,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.2,
+      "directional_accuracy_14d": 0.25,
       "directional_accuracy_30d": 0.3125,
       "consecutive_hits": 0
     },
@@ -94,25 +94,25 @@
       "calibration_14d": 0.0,
       "calibration_30d": 0.0625,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.4,
+      "directional_accuracy_14d": 0.5,
       "directional_accuracy_30d": 0.3125,
       "consecutive_hits": 0
     },
     "ETH-USD": {
       "calibration_7d": null,
-      "calibration_14d": 0.2,
+      "calibration_14d": 0.0,
       "calibration_30d": 0.0625,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.6,
+      "directional_accuracy_14d": 0.5,
       "directional_accuracy_30d": 0.625,
       "consecutive_hits": 0
     },
     "FXI": {
       "calibration_7d": null,
-      "calibration_14d": 0.2,
+      "calibration_14d": 0.25,
       "calibration_30d": 0.125,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.4,
+      "directional_accuracy_14d": 0.5,
       "directional_accuracy_30d": 0.5625,
       "consecutive_hits": 0
     },
@@ -121,7 +121,7 @@
       "calibration_14d": 0.0,
       "calibration_30d": 0.0625,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.6,
+      "directional_accuracy_14d": 0.75,
       "directional_accuracy_30d": 0.6875,
       "consecutive_hits": 0
     },
@@ -130,16 +130,16 @@
       "calibration_14d": 0.0,
       "calibration_30d": 0.0625,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.4,
+      "directional_accuracy_14d": 0.5,
       "directional_accuracy_30d": 0.6875,
       "consecutive_hits": 0
     },
     "HG=F": {
       "calibration_7d": null,
-      "calibration_14d": 0.4,
+      "calibration_14d": 0.5,
       "calibration_30d": 0.375,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.2,
+      "directional_accuracy_14d": 0.25,
       "directional_accuracy_30d": 0.5,
       "consecutive_hits": 0
     },
@@ -148,7 +148,7 @@
       "calibration_14d": 0.0,
       "calibration_30d": 0.1875,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.8,
+      "directional_accuracy_14d": 0.75,
       "directional_accuracy_30d": 0.6875,
       "consecutive_hits": 0
     },
@@ -157,7 +157,7 @@
       "calibration_14d": 0.0,
       "calibration_30d": 0.0625,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.2,
+      "directional_accuracy_14d": 0.25,
       "directional_accuracy_30d": 0.3125,
       "consecutive_hits": 0
     },
@@ -166,7 +166,7 @@
       "calibration_14d": 0.0,
       "calibration_30d": 0.0,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.2,
+      "directional_accuracy_14d": 0.25,
       "directional_accuracy_30d": 0.25,
       "consecutive_hits": 0
     },
@@ -175,16 +175,16 @@
       "calibration_14d": 0.0,
       "calibration_30d": 0.0,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.8,
+      "directional_accuracy_14d": 0.75,
       "directional_accuracy_30d": 0.4375,
       "consecutive_hits": 0
     },
     "NG=F": {
       "calibration_7d": null,
-      "calibration_14d": 0.8,
+      "calibration_14d": 0.75,
       "calibration_30d": 0.5,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.4,
+      "directional_accuracy_14d": 0.5,
       "directional_accuracy_30d": 0.4375,
       "consecutive_hits": 0
     },
@@ -193,7 +193,7 @@
       "calibration_14d": 0.0,
       "calibration_30d": 0.0625,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.2,
+      "directional_accuracy_14d": 0.25,
       "directional_accuracy_30d": 0.3125,
       "consecutive_hits": 0
     },
@@ -202,7 +202,7 @@
       "calibration_14d": 0.0,
       "calibration_30d": 0.0625,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.6,
+      "directional_accuracy_14d": 0.75,
       "directional_accuracy_30d": 0.625,
       "consecutive_hits": 0
     },
@@ -211,7 +211,7 @@
       "calibration_14d": 0.0,
       "calibration_30d": 0.125,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.4,
+      "directional_accuracy_14d": 0.5,
       "directional_accuracy_30d": 0.625,
       "consecutive_hits": 0
     },
@@ -220,13 +220,13 @@
       "calibration_14d": 0.0,
       "calibration_30d": 0.125,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.4,
+      "directional_accuracy_14d": 0.5,
       "directional_accuracy_30d": 0.5,
       "consecutive_hits": 0
     },
     "SPY": {
       "calibration_7d": null,
-      "calibration_14d": 0.2,
+      "calibration_14d": 0.25,
       "calibration_30d": 0.125,
       "directional_accuracy_7d": null,
       "directional_accuracy_14d": 0.0,
@@ -238,16 +238,16 @@
       "calibration_14d": 0.0,
       "calibration_30d": 0.0625,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.2,
+      "directional_accuracy_14d": 0.25,
       "directional_accuracy_30d": 0.25,
       "consecutive_hits": 0
     },
     "UVXY": {
       "calibration_7d": null,
-      "calibration_14d": 0.2,
+      "calibration_14d": 0.25,
       "calibration_30d": 0.125,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.2,
+      "directional_accuracy_14d": 0.25,
       "directional_accuracy_30d": 0.3125,
       "consecutive_hits": 1
     },
@@ -256,16 +256,16 @@
       "calibration_14d": 0.0,
       "calibration_30d": 0.0625,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.4,
+      "directional_accuracy_14d": 0.5,
       "directional_accuracy_30d": 0.375,
       "consecutive_hits": 0
     },
     "XLF": {
       "calibration_7d": null,
-      "calibration_14d": 0.4,
+      "calibration_14d": 0.5,
       "calibration_30d": 0.125,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.2,
+      "directional_accuracy_14d": 0.25,
       "directional_accuracy_30d": 0.25,
       "consecutive_hits": 0
     },
@@ -274,13 +274,13 @@
       "calibration_14d": 0.0,
       "calibration_30d": 0.125,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.2,
+      "directional_accuracy_14d": 0.25,
       "directional_accuracy_30d": 0.5,
       "consecutive_hits": 0
     },
     "ZC=F": {
       "calibration_7d": null,
-      "calibration_14d": 0.4,
+      "calibration_14d": 0.25,
       "calibration_30d": 0.375,
       "directional_accuracy_7d": null,
       "directional_accuracy_14d": 0.0,
@@ -292,7 +292,7 @@
       "calibration_14d": 0.0,
       "calibration_30d": 0.25,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.2,
+      "directional_accuracy_14d": 0.25,
       "directional_accuracy_30d": 0.5,
       "consecutive_hits": 0
     },
@@ -310,13 +310,13 @@
       "calibration_14d": 0.0,
       "calibration_30d": 0.0625,
       "directional_accuracy_7d": null,
-      "directional_accuracy_14d": 0.2,
+      "directional_accuracy_14d": 0.25,
       "directional_accuracy_30d": 0.3125,
       "consecutive_hits": 0
     },
     "^VIX": {
       "calibration_7d": null,
-      "calibration_14d": 0.2,
+      "calibration_14d": 0.25,
       "calibration_30d": 0.1875,
       "directional_accuracy_7d": null,
       "directional_accuracy_14d": 0.0,
