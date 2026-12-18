@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T01:21:11.458225",
+  "generated_at": "2026-12-18T18:42:51.462520",
   "global": {
     "forecasts_graded_total": 9588,
-    "directional_accuracy_7d": 0.2649,
-    "directional_accuracy_14d": 0.3283,
-    "directional_accuracy_30d": 0.3935,
-    "directional_accuracy_alltime": 0.5244,
+    "directional_accuracy_7d": 0.2715,
+    "directional_accuracy_14d": 0.3308,
+    "directional_accuracy_30d": 0.3945,
+    "directional_accuracy_alltime": 0.5245,
     "trend": "DECLINING"
   },
   "by_horizon": {
@@ -32,14 +32,14 @@
       "forecasts_graded": 3432
     },
     "90": {
-      "calibration_7d": 0.0861,
-      "calibration_14d": 0.08,
-      "calibration_30d": 0.1326,
-      "calibration_alltime": 0.4892,
-      "directional_accuracy_7d": 0.2649,
-      "directional_accuracy_14d": 0.2727,
-      "directional_accuracy_30d": 0.307,
-      "directional_accuracy_alltime": 0.5341,
+      "calibration_7d": 0.0993,
+      "calibration_14d": 0.0873,
+      "calibration_30d": 0.1372,
+      "calibration_alltime": 0.4901,
+      "directional_accuracy_7d": 0.2715,
+      "directional_accuracy_14d": 0.2764,
+      "directional_accuracy_30d": 0.3093,
+      "directional_accuracy_alltime": 0.5346,
       "forecasts_graded": 2228
     }
   },
