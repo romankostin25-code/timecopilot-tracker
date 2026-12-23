@@ -120,6 +120,46 @@
     "nlp_processed": true
   },
   {
+    "id": "7d23ac10001c9eb6",
+    "source": "CNBC Markets",
+    "source_type": "macro",
+    "headline": "Trump says 'no immediate plan' for new military action against Iran",
+    "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+    "summary_raw": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
+    "published_at": "Wed, 23 Dec 2026 02:46:15 GMT",
+    "fetched_at": "2026-12-23T02:57:20.183702+00:00",
+    "assets_affected": [],
+    "sentiment": null,
+    "sentiment_confidence": null,
+    "event_type": "irrelevant",
+    "impact_horizon": null,
+    "summary": null,
+    "signal_direction": {},
+    "signal_strength": {},
+    "decay_weight": 1.0,
+    "nlp_processed": true
+  },
+  {
+    "id": "a4177f1839d212bf",
+    "source": "CryptoSlate",
+    "source_type": "crypto",
+    "headline": "Ecuador moves to open its multibillion-dollar remittance market to stablecoins",
+    "url": "https://cryptoslate.com/ecuador-moves-to-open-its-multibillion-dollar-remittance-market-to-stablecoins/",
+    "summary_raw": "<p>The Assembly approved a bill that would let eligible stablecoins help move remittances, with final settlement in U.S. dollars inside Ecuador.</p>\n<p><a href=\"https://cryptoslate.com/ecuador-moves-to-open-its-multibillion-dollar-remittance-market-to-stablecoins/\">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href=\"https://cryptoslate.com/newsletters/#newsletter-catalyst\">Get The Catalyst in your inbox</a></p>",
+    "published_at": "Wed, 23 Dec 2026 02:30:51 +0000",
+    "fetched_at": "2026-12-23T02:57:44.978823+00:00",
+    "assets_affected": [],
+    "sentiment": null,
+    "sentiment_confidence": null,
+    "event_type": "irrelevant",
+    "impact_horizon": null,
+    "summary": null,
+    "signal_direction": {},
+    "signal_strength": {},
+    "decay_weight": 1.0,
+    "nlp_processed": true
+  },
+  {
     "id": "2cba3e6fae1be8b0",
     "source": "CryptoSlate",
     "source_type": "crypto",
@@ -2191,13 +2231,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "92d27a70f5c2e853",
@@ -2211,13 +2251,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "b8d81898d5e08899",
@@ -2471,13 +2511,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "fb28eb836f0819f4",
@@ -2491,13 +2531,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "fef75610c3febb1b",
@@ -2511,13 +2551,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "52b80c48ccb3a957",
@@ -2531,13 +2571,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "d3dde49dfee18fde",
@@ -2551,13 +2591,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "eb36faa5c968ff15",
@@ -2571,13 +2611,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "13d05251ba49d42b",
@@ -2591,13 +2631,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "bbeba5c2c37d69f7",
@@ -2611,13 +2651,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "032159ae18967c26",
@@ -2631,13 +2671,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "634a4c749daa5b02",
@@ -2651,13 +2691,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "ceed48e7f75b84c0",
@@ -2671,13 +2711,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "2dd093294a8c5efc",
@@ -2691,13 +2731,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "e9e8efa02b0e1593",
@@ -2711,13 +2751,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "a5fc8975f471b608",
@@ -2731,13 +2771,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "5001b27fa865f0c7",
@@ -2751,13 +2791,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "91b513468979b4cc",
@@ -2771,13 +2811,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "759650a1256f59ba",
@@ -2791,13 +2831,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "2e6515f6049d3896",
@@ -2811,13 +2851,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "1a440a95cdb96400",
@@ -2831,13 +2871,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "6b710d10698839ef",
@@ -2851,13 +2891,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "1ec452c7554897c0",
@@ -2871,13 +2911,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "4cb3f7c66a870554",
@@ -2891,13 +2931,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "89efd83bb780dc9b",
@@ -2911,13 +2951,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "1e3ac97e48e7ee04",
@@ -2931,13 +2971,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "305010fe2774c7a3",
@@ -2951,13 +2991,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "aa4f558172c33161",
@@ -2971,13 +3011,13 @@
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
-    "event_type": null,
+    "event_type": "irrelevant",
     "impact_horizon": null,
     "summary": null,
     "signal_direction": {},
     "signal_strength": {},
     "decay_weight": 1.0,
-    "nlp_processed": false
+    "nlp_processed": true
   },
   {
     "id": "ea7e406526b0ddd1",
@@ -10988,6 +11028,166 @@
     "summary_raw": "",
     "published_at": "Fri, 01 Mar 2024 14:47:00 GMT",
     "fetched_at": "2026-12-21T22:01:16.718601+00:00",
+    "assets_affected": [],
+    "sentiment": null,
+    "sentiment_confidence": null,
+    "event_type": null,
+    "impact_horizon": null,
+    "summary": null,
+    "signal_direction": {},
+    "signal_strength": {},
+    "decay_weight": 1.0,
+    "nlp_processed": false
+  },
+  {
+    "id": "7e66208fd1cb3dec",
+    "source": "Investing.com Stocks",
+    "source_type": "equities",
+    "headline": "XPeng opens Level 4 Robotaxi service to public in Guangzhou",
+    "url": "https://www.investing.com/news/stock-market-news/xpeng-opens-level-4-robotaxi-service-to-public-in-guangzhou-5101921",
+    "summary_raw": "",
+    "published_at": "2026-12-23 02:31:18",
+    "fetched_at": "2026-12-23T02:57:30.570357+00:00",
+    "assets_affected": [],
+    "sentiment": null,
+    "sentiment_confidence": null,
+    "event_type": null,
+    "impact_horizon": null,
+    "summary": null,
+    "signal_direction": {},
+    "signal_strength": {},
+    "decay_weight": 1.0,
+    "nlp_processed": false
+  },
+  {
+    "id": "60d00e3d8a98d3a6",
+    "source": "Investing.com Stocks",
+    "source_type": "equities",
+    "headline": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+    "url": "https://www.investing.com/news/stock-market-news/tesla-sued-over-fatal-2025-crash-tied-to-driverassistance-technology-5101904",
+    "summary_raw": "",
+    "published_at": "2026-12-23 02:24:43",
+    "fetched_at": "2026-12-23T02:57:30.570375+00:00",
+    "assets_affected": [],
+    "sentiment": null,
+    "sentiment_confidence": null,
+    "event_type": null,
+    "impact_horizon": null,
+    "summary": null,
+    "signal_direction": {},
+    "signal_strength": {},
+    "decay_weight": 1.0,
+    "nlp_processed": false
+  },
+  {
+    "id": "183ece677b37911a",
+    "source": "Investing.com Stocks",
+    "source_type": "equities",
+    "headline": "Australia\u2019s Perpetual faces KKR lawsuit over scrapped A$2.2 billion deal",
+    "url": "https://www.investing.com/news/stock-market-news/australias-perpetual-faces-kkr-lawsuit-over-scrapped-a22-billion-deal-5101829",
+    "summary_raw": "",
+    "published_at": "2026-12-23 01:54:22",
+    "fetched_at": "2026-12-23T02:57:30.570384+00:00",
+    "assets_affected": [],
+    "sentiment": null,
+    "sentiment_confidence": null,
+    "event_type": null,
+    "impact_horizon": null,
+    "summary": null,
+    "signal_direction": {},
+    "signal_strength": {},
+    "decay_weight": 1.0,
+    "nlp_processed": false
+  },
+  {
+    "id": "73384ce9c22df2f7",
+    "source": "Investing.com Stocks",
+    "source_type": "equities",
+    "headline": "OpenAI mandates safety approvals for inference research after Hugging Face breach",
+    "url": "https://www.investing.com/news/stock-market-news/openai-mandates-safety-approvals-for-inference-research-after-hugging-face-breach-5101821",
+    "summary_raw": "",
+    "published_at": "2026-12-23 01:50:36",
+    "fetched_at": "2026-12-23T02:57:30.570391+00:00",
+    "assets_affected": [],
+    "sentiment": null,
+    "sentiment_confidence": null,
+    "event_type": null,
+    "impact_horizon": null,
+    "summary": null,
+    "signal_direction": {},
+    "signal_strength": {},
+    "decay_weight": 1.0,
+    "nlp_processed": false
+  },
+  {
+    "id": "ce50eff06803e674",
+    "source": "Investing.com Stocks",
+    "source_type": "equities",
+    "headline": "+110%, +78%, +70%: The AI picks that didn\u2019t wait for the Santa rally",
+    "url": "https://www.investing.com/news/stock-market-news/110-78-70-the-ai-picks-that-didnt-wait-for-the-santa-rally-5101800",
+    "summary_raw": "",
+    "published_at": "2026-12-23 01:48:31",
+    "fetched_at": "2026-12-23T02:57:30.570396+00:00",
+    "assets_affected": [],
+    "sentiment": null,
+    "sentiment_confidence": null,
+    "event_type": null,
+    "impact_horizon": null,
+    "summary": null,
+    "signal_direction": {},
+    "signal_strength": {},
+    "decay_weight": 1.0,
+    "nlp_processed": false
+  },
+  {
+    "id": "5a8b41921ce0737b",
+    "source": "Investing.com Stocks",
+    "source_type": "equities",
+    "headline": "Why is Woodside Energy stock gaining today?",
+    "url": "https://www.investing.com/news/stock-market-news/why-is-woodside-energy-stock-gaining-today-93CH-5101798",
+    "summary_raw": "",
+    "published_at": "2026-12-23 01:47:09",
+    "fetched_at": "2026-12-23T02:57:30.570402+00:00",
+    "assets_affected": [],
+    "sentiment": null,
+    "sentiment_confidence": null,
+    "event_type": null,
+    "impact_horizon": null,
+    "summary": null,
+    "signal_direction": {},
+    "signal_strength": {},
+    "decay_weight": 1.0,
+    "nlp_processed": false
+  },
+  {
+    "id": "1305cc53a505f61e",
+    "source": "Investing.com Stocks",
+    "source_type": "equities",
+    "headline": "GTCR nears deal to acquire Applied Systems from Hellman & Friedman - Reuters",
+    "url": "https://www.investing.com/news/stock-market-news/gtcr-nears-deal-to-acquire-applied-systems-from-hellman--friedman--reuters-5101782",
+    "summary_raw": "",
+    "published_at": "2026-12-23 01:43:20",
+    "fetched_at": "2026-12-23T02:57:30.570408+00:00",
+    "assets_affected": [],
+    "sentiment": null,
+    "sentiment_confidence": null,
+    "event_type": null,
+    "impact_horizon": null,
+    "summary": null,
+    "signal_direction": {},
+    "signal_strength": {},
+    "decay_weight": 1.0,
+    "nlp_processed": false
+  },
+  {
+    "id": "721209d6b569c8a0",
+    "source": "Investing.com Stocks",
+    "source_type": "equities",
+    "headline": "PJM grid watchdog urges halt to new data center connections, Bloomberg reports",
+    "url": "https://www.investing.com/news/stock-market-news/pjm-grid-watchdog-urges-halt-to-new-data-center-connections-bloomberg-reports-93CH-5101776",
+    "summary_raw": "",
+    "published_at": "2026-12-23 01:33:57",
+    "fetched_at": "2026-12-23T02:57:30.570414+00:00",
     "assets_affected": [],
     "sentiment": null,
     "sentiment_confidence": null,
