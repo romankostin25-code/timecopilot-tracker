@@ -1,250 +1,250 @@
 {
   "SPY": {
-    "price": 734.440002,
+    "price": 728.700012,
     "prev_close": 731.47998,
-    "change_pct": 0.4047,
+    "change_pct": -0.38,
     "name": "S&P 500 ETF",
     "class": "equity_etf",
-    "fetched_at": "2026-12-23T21:21:04.841462+00:00"
+    "fetched_at": "2026-12-24T01:38:59.227506+00:00"
   },
   "QQQ": {
-    "price": 677.26001,
+    "price": 669.190002,
     "prev_close": 677.98999,
-    "change_pct": -0.1077,
+    "change_pct": -1.298,
     "name": "Nasdaq 100 ETF",
     "class": "equity_etf",
-    "fetched_at": "2026-12-23T21:21:04.985239+00:00"
+    "fetched_at": "2026-12-24T01:38:59.378237+00:00"
   },
   "IWM": {
-    "price": 266.820007,
+    "price": 265.579987,
     "prev_close": 267.589996,
-    "change_pct": -0.2877,
+    "change_pct": -0.7512,
     "name": "Russell 2000 ETF",
     "class": "equity_etf",
-    "fetched_at": "2026-12-23T21:21:05.126564+00:00"
+    "fetched_at": "2026-12-24T01:38:59.533355+00:00"
   },
   "XLE": {
-    "price": 61.529999,
+    "price": 61.450001,
     "prev_close": 60.549999,
-    "change_pct": 1.6185,
+    "change_pct": 1.4864,
     "name": "Energy Select ETF",
     "class": "equity_etf",
-    "fetched_at": "2026-12-23T21:21:05.258276+00:00"
+    "fetched_at": "2026-12-24T01:38:59.708248+00:00"
   },
   "XLF": {
-    "price": 55.509998,
+    "price": 55.25,
     "prev_close": 54.950001,
-    "change_pct": 1.0191,
+    "change_pct": 0.5459,
     "name": "Financials Select ETF",
     "class": "equity_etf",
-    "fetched_at": "2026-12-23T21:21:05.392988+00:00"
+    "fetched_at": "2026-12-24T01:38:59.863268+00:00"
   },
   "XLK": {
-    "price": 166.809998,
+    "price": 164.740005,
     "prev_close": 168.589996,
-    "change_pct": -1.0558,
+    "change_pct": -2.2836,
     "name": "Technology Select ETF",
     "class": "equity_etf",
-    "fetched_at": "2026-12-23T21:21:05.532610+00:00"
+    "fetched_at": "2026-12-24T01:39:00.030705+00:00"
   },
   "GLD": {
-    "price": 331.359985,
+    "price": 329.679993,
     "prev_close": 331.290009,
-    "change_pct": 0.0211,
+    "change_pct": -0.486,
     "name": "Gold ETF (GLD)",
     "class": "equity_etf",
-    "fetched_at": "2026-12-23T21:21:05.645155+00:00"
+    "fetched_at": "2026-12-24T01:39:00.183188+00:00"
   },
   "SLV": {
-    "price": 37.860001,
+    "price": 37.419998,
     "prev_close": 37.900002,
-    "change_pct": -0.1055,
+    "change_pct": -1.2665,
     "name": "Silver ETF (SLV)",
     "class": "equity_etf",
-    "fetched_at": "2026-12-23T21:21:05.779712+00:00"
+    "fetched_at": "2026-12-24T01:39:00.303074+00:00"
   },
   "TLT": {
-    "price": 79.889999,
+    "price": 79.879997,
     "prev_close": 79.980003,
-    "change_pct": -0.1125,
+    "change_pct": -0.125,
     "name": "20Y+ Treasury ETF",
     "class": "fixed_income",
-    "fetched_at": "2026-12-23T21:21:05.920557+00:00"
+    "fetched_at": "2026-12-24T01:39:00.459911+00:00"
   },
   "IEF": {
-    "price": 90.75,
+    "price": 90.760002,
     "prev_close": 90.720001,
-    "change_pct": 0.0331,
+    "change_pct": 0.0441,
     "name": "7-10Y Treasury ETF",
     "class": "fixed_income",
-    "fetched_at": "2026-12-23T21:21:06.068563+00:00"
+    "fetched_at": "2026-12-24T01:39:00.661699+00:00"
   },
   "HYG": {
-    "price": 76.199997,
+    "price": 76.120003,
     "prev_close": 76.160004,
-    "change_pct": 0.0525,
+    "change_pct": -0.0525,
     "name": "High Yield Bond ETF",
     "class": "fixed_income",
-    "fetched_at": "2026-12-23T21:21:06.217478+00:00"
+    "fetched_at": "2026-12-24T01:39:00.809665+00:00"
   },
   "LQD": {
-    "price": 103.029999,
+    "price": 102.919998,
     "prev_close": 102.970001,
-    "change_pct": 0.0583,
+    "change_pct": -0.0486,
     "name": "Investment Grade Bond ETF",
     "class": "fixed_income",
-    "fetched_at": "2026-12-23T21:21:06.353851+00:00"
+    "fetched_at": "2026-12-24T01:39:00.965326+00:00"
   },
   "BIL": {
     "price": 91.279999,
-    "prev_close": 91.580002,
-    "change_pct": -0.3276,
+    "prev_close": 91.261002,
+    "change_pct": 0.0208,
     "name": "1-3 Month T-Bill ETF",
     "class": "fixed_income",
-    "fetched_at": "2026-12-23T21:21:06.480781+00:00"
+    "fetched_at": "2026-12-24T01:39:01.108156+00:00"
   },
   "^TNX": {
     "price": 5.028,
-    "prev_close": 5.01,
-    "change_pct": 0.3593,
+    "prev_close": 5.011,
+    "change_pct": 0.3392,
     "name": "US 10Y Treasury Yield",
     "class": "rates",
-    "fetched_at": "2026-12-23T21:21:06.585839+00:00"
+    "fetched_at": "2026-12-24T01:39:01.219552+00:00"
   },
   "GC=F": {
-    "price": 3638.399902,
+    "price": 3622.800049,
     "prev_close": 3607.300049,
-    "change_pct": 0.8621,
+    "change_pct": 0.4297,
     "name": "Gold Futures",
     "class": "commodity",
-    "fetched_at": "2026-12-23T21:21:06.693479+00:00"
+    "fetched_at": "2026-12-24T01:39:01.333060+00:00"
   },
   "SI=F": {
-    "price": 42.200001,
+    "price": 41.939999,
     "prev_close": 40.977001,
-    "change_pct": 2.9846,
+    "change_pct": 2.3501,
     "name": "Silver Futures",
     "class": "commodity",
-    "fetched_at": "2026-12-23T21:21:06.807975+00:00"
+    "fetched_at": "2026-12-24T01:39:01.464267+00:00"
   },
   "CL=F": {
-    "price": 81.279999,
+    "price": 81.239998,
     "prev_close": 84.339996,
-    "change_pct": -3.6282,
+    "change_pct": -3.6756,
     "name": "WTI Crude Oil",
     "class": "commodity",
-    "fetched_at": "2026-12-23T21:21:06.910353+00:00"
+    "fetched_at": "2026-12-24T01:39:01.577973+00:00"
   },
   "NG=F": {
-    "price": 3.194,
+    "price": 3.176,
     "prev_close": 3.579,
-    "change_pct": -10.7572,
+    "change_pct": -11.2601,
     "name": "Natural Gas",
     "class": "commodity",
-    "fetched_at": "2026-12-23T21:21:07.064251+00:00"
+    "fetched_at": "2026-12-24T01:39:01.701662+00:00"
   },
   "HG=F": {
-    "price": 5.494,
+    "price": 5.4795,
     "prev_close": 5.3885,
-    "change_pct": 1.9579,
+    "change_pct": 1.6888,
     "name": "Copper Futures",
     "class": "commodity",
-    "fetched_at": "2026-12-23T21:21:07.173026+00:00"
+    "fetched_at": "2026-12-24T01:39:01.843115+00:00"
   },
   "ZW=F": {
-    "price": 553.5,
+    "price": 553.0,
     "prev_close": 547.5,
-    "change_pct": 1.0959,
+    "change_pct": 1.0046,
     "name": "Wheat Futures",
     "class": "commodity",
-    "fetched_at": "2026-12-23T21:21:07.282225+00:00"
+    "fetched_at": "2026-12-24T01:39:01.984607+00:00"
   },
   "ZC=F": {
-    "price": 447.25,
+    "price": 447.5,
     "prev_close": 442.75,
-    "change_pct": 1.0164,
+    "change_pct": 1.0728,
     "name": "Corn Futures",
     "class": "commodity",
-    "fetched_at": "2026-12-23T21:21:07.396227+00:00"
+    "fetched_at": "2026-12-24T01:39:02.142453+00:00"
   },
   "^VIX": {
-    "price": 15.73,
-    "prev_close": 17.0,
-    "change_pct": -7.4706,
+    "price": 15.68,
+    "prev_close": 17.35,
+    "change_pct": -9.6254,
     "name": "CBOE Volatility Index",
     "class": "volatility",
-    "fetched_at": "2026-12-23T21:21:07.500683+00:00"
+    "fetched_at": "2026-12-24T01:39:02.253762+00:00"
   },
   "UVXY": {
-    "price": 17.120001,
+    "price": 17.59,
     "prev_close": 17.290001,
-    "change_pct": -0.9832,
+    "change_pct": 1.7351,
     "name": "ProShares Ultra VIX ETF",
     "class": "volatility",
-    "fetched_at": "2026-12-23T21:21:07.603261+00:00"
+    "fetched_at": "2026-12-24T01:39:02.374569+00:00"
   },
   "DX-Y.NYB": {
-    "price": 106.335999,
-    "prev_close": 106.160004,
-    "change_pct": 0.1658,
+    "price": 106.325996,
+    "prev_close": 106.110001,
+    "change_pct": 0.2036,
     "name": "US Dollar Index",
     "class": "macro",
-    "fetched_at": "2026-12-23T21:21:07.710410+00:00"
+    "fetched_at": "2026-12-24T01:39:02.509022+00:00"
   },
   "^IRX": {
     "price": 4.335,
-    "prev_close": 4.303,
-    "change_pct": 0.7437,
+    "prev_close": 4.33,
+    "change_pct": 0.1155,
     "name": "13-Week T-Bill Yield",
     "class": "rates",
-    "fetched_at": "2026-12-23T21:21:07.816506+00:00"
+    "fetched_at": "2026-12-24T01:39:02.619998+00:00"
   },
   "BTC-USD": {
-    "price": 46917.558594,
+    "price": 47065.941406,
     "prev_close": 47983.519531,
-    "change_pct": -2.2215,
+    "change_pct": -1.9123,
     "name": "Bitcoin",
     "class": "crypto",
-    "fetched_at": "2026-12-23T21:21:07.920868+00:00"
+    "fetched_at": "2026-12-24T01:39:02.729078+00:00"
   },
   "ETH-USD": {
-    "price": 1514.550049,
+    "price": 1527.880005,
     "prev_close": 1545.010254,
-    "change_pct": -1.9715,
+    "change_pct": -1.1087,
     "name": "Ethereum",
     "class": "crypto",
-    "fetched_at": "2026-12-23T21:21:08.017653+00:00"
+    "fetched_at": "2026-12-24T01:39:02.895415+00:00"
   },
   "SOL-USD": {
-    "price": 58.77,
+    "price": 59.07,
     "prev_close": 60.407288,
-    "change_pct": -2.7104,
+    "change_pct": -2.2138,
     "name": "Solana",
     "class": "crypto",
-    "fetched_at": "2026-12-23T21:21:08.121309+00:00"
+    "fetched_at": "2026-12-24T01:39:03.017446+00:00"
   },
   "EEM": {
-    "price": 56.939999,
+    "price": 56.689999,
     "prev_close": 57.540001,
-    "change_pct": -1.0428,
+    "change_pct": -1.4772,
     "name": "Emerging Markets ETF",
     "class": "equity_etf",
-    "fetched_at": "2026-12-23T21:21:08.249444+00:00"
+    "fetched_at": "2026-12-24T01:39:03.202381+00:00"
   },
   "EFA": {
-    "price": 99.75,
+    "price": 99.099998,
     "prev_close": 98.629997,
-    "change_pct": 1.1356,
+    "change_pct": 0.4765,
     "name": "EAFE Developed Mkts ETF",
     "class": "equity_etf",
-    "fetched_at": "2026-12-23T21:21:08.430062+00:00"
+    "fetched_at": "2026-12-24T01:39:03.377984+00:00"
   },
   "FXI": {
-    "price": 31.52,
+    "price": 31.200001,
     "prev_close": 30.889999,
-    "change_pct": 2.0395,
+    "change_pct": 1.0036,
     "name": "China Large-Cap ETF",
     "class": "equity_etf",
-    "fetched_at": "2026-12-23T21:21:08.551252+00:00"
+    "fetched_at": "2026-12-24T01:39:03.534761+00:00"
   }
 }
